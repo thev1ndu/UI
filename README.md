@@ -1,4 +1,4 @@
-This repository is a **curated list of modern UI libraries, component kits, motion frameworks, and Tailwind-based design systems** for building beautiful, interactive web applications.
+This repository is a **curated list of modern UI libraries, component kits, motion frameworks, and Tailwind-based design systems** for building beautiful, interactive web applications. 
 
 | Library           | Purpose                                                                     | Tech Stack                                 | Link                                   |
 | ----------------- | --------------------------------------------------------------------------- | ------------------------------------------ | -------------------------------------- |
